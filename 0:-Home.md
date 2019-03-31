@@ -12,6 +12,6 @@ This project aims to accomplish this objective by integrating the features of HE
 
 [Post Installation](https://github.com/mutedmouse/HELK4SO/wiki/3:-Post-Installation)
 
-[Usage]()
+[Usage](https://github.com/mutedmouse/HELK4SO/wiki/4:-Usage)
 
 [Resources]()
