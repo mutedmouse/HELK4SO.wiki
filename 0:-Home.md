@@ -14,4 +14,4 @@ This project aims to accomplish this objective by integrating the features of HE
 
 [Usage](https://github.com/mutedmouse/HELK4SO/wiki/4:-Usage)
 
-[Resources]()
+[Resources](https://github.com/mutedmouse/HELK4SO/wiki/5:-Resources)
