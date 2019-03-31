@@ -1,4 +1,4 @@
-#Prerequisites
+# Prerequisites
 Requirements for installation are:
 * Running Security Onion Master sensor (mgmt interface on Network A)
 * Installation disk or ISO for Security Onion
