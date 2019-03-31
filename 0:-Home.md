@@ -10,7 +10,7 @@ This project aims to accomplish this objective by integrating the features of HE
 
 [Installation](https://github.com/mutedmouse/HELK4SO/wiki/2:-Installation)
 
-[Post Installation]()
+[Post Installation](https://github.com/mutedmouse/HELK4SO/wiki/3:-Post-Installation)
 
 [Usage]()
 
