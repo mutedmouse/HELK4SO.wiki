@@ -6,7 +6,7 @@ Several options exist to collect host and network metadata separately, and even 
 
 This project aims to accomplish this objective by integrating the features of HELK into Security Onion.  An associated project SO4HELK will be undertaken as well, to integrate Security Onion capabilities into existing HELK architectures.
 
-[Prerequisites] ()
+[Prerequisites] (https://github.com/mutedmouse/HELK4SO/wiki/1:-Prerequisites)
 
 [Installation] ()
 
