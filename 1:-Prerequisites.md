@@ -7,3 +7,12 @@ Requirements for installation are:
 Please reference diagram below for ideal supporting architecture:
 ![DIagram](https://github.com/mutedmouse/HELK4SO/blob/master/resources/Diagram.PNG)
 
+[Home](https://github.com/mutedmouse/HELK4SO/wiki/Home)
+
+[Installation](https://github.com/mutedmouse/HELK4SO/wiki/2:-Installation)
+
+[Post Installation](https://github.com/mutedmouse/HELK4SO/wiki/3:-Post-Installation)
+
+[Usage](https://github.com/mutedmouse/HELK4SO/wiki/4:-Usage)
+
+[Resources](https://github.com/mutedmouse/HELK4SO/wiki/5:-Resources)
