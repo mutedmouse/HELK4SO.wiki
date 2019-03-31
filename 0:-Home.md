@@ -8,7 +8,7 @@ This project aims to accomplish this objective by integrating the features of HE
 
 [Prerequisites](https://github.com/mutedmouse/HELK4SO/wiki/1:-Prerequisites)
 
-[Installation]()
+[Installation](https://github.com/mutedmouse/HELK4SO/wiki/2:-Installation)
 
 [Post Installation]()
 
