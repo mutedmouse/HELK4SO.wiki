@@ -92,3 +92,15 @@ This user must be allowed to execute as sudo on master server.
 
 Use [e] option and the IP address of the management interface of this sensor in the so-allow prompts
 ![Allow management ip address of sensor in so-allow](https://github.com/mutedmouse/HELK4SO/blob/master/resources/Setup-34.png)
+
+Reboot and enjoy.  Please add index pattern "logs-*" on the master server to start displaying logs.
+
+[Home](https://github.com/mutedmouse/HELK4SO/wiki/Home)
+
+[Prerequisites](https://github.com/mutedmouse/HELK4SO/wiki/1:-Prerequisites)
+
+[Post Installation](https://github.com/mutedmouse/HELK4SO/wiki/3:-Post-Installation)
+
+[Usage](https://github.com/mutedmouse/HELK4SO/wiki/4:-Usage)
+
+[Resources](https://github.com/mutedmouse/HELK4SO/wiki/5:-Resources)
