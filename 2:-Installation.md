@@ -1,4 +1,5 @@
-#Boot from the SecurityOnion ISO or installation disk
+# Complete OS installation
+Boot from the SecurityOnion ISO or installation disk
 Upon boot completion, run the installation link on the Desktop.
 
 This installation guide begins after first boot following installation of the Operating System.
